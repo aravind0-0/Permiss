@@ -51,18 +51,15 @@ export class CartPage{
 
         const cart = "cart1"
 
-        for(const prodid of cartitems[cart].items){
+        for (let i = 0; i < count; i++) {
+            const itemPrice = await (await this.locatorclass.cartItemPriceGeneral(this.page)).nth(i);
 
-            this.evidence.itemsids +='\n'+prodid
+            const priceText = await itemPrice.innerText();
 
-            let itemprice = await this.locatorclass.cartItemPrice(this.page,prodid[1])
+            this.evidence.itemsids += `\nItem ${i + 1}-${priceText}`;
 
-            this.evidence.itemsids  += '-'+await itemprice.innerText()
-
-           let prodprice : number =  await this.getPrice(itemprice)
-
-           total+=prodprice    
-
+            const prodPrice: number = await this.getPrice(itemPrice);
+            total += prodPrice;
         }
         this.log.info("Total Price calculated without taxes",{price:total})
 
