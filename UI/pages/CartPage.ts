@@ -44,6 +44,11 @@ export class CartPage{
 
         this.evidence.itemsids = ''
 
+        let count = await(await this.locatorclass.cartItemPriceGeneral(this.page)).count()
+
+        this.evidence.itemcount = count
+
+
         const cart = "cart1"
 
         for(const prodid of cartitems[cart].items){

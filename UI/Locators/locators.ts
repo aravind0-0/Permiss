@@ -99,6 +99,10 @@ export class locators {
         return page.getByTestId('cart-item-price-prod-'+id)
      }
 
+     async cartItemPriceGeneral(page:Page){
+        return page.getByTestId(/cart-item-price-prod-/i)
+     }
+
      async cartTax(page:Page){
         return page.getByTestId('cart-tax')
      }
