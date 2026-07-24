@@ -38,6 +38,10 @@ test('Add Multiple items to cart and Assert the Cart Page', async ({ page,log, e
 
     await screenshot(page,testInfo,"Item removed CartPage")
 
+    log.info("Verifying the updated total")
+
+    await cartpage.verifyTotal()
+
 
 });
 
