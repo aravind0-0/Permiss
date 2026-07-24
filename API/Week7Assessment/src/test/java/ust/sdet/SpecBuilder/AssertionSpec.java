@@ -4,7 +4,6 @@ import io.qameta.allure.Step;
 import io.restassured.builder.ResponseSpecBuilder;
 import io.restassured.specification.ResponseSpecification;
 
-import static io.restassured.RestAssured.given;
 
 public class AssertionSpec {
 

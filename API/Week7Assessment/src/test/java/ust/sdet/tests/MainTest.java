@@ -1,12 +1,10 @@
 package ust.sdet.tests;
 
 import io.qameta.allure.*;
-import io.restassured.response.Response;
 import org.junit.jupiter.api.Test;
 import org.junit.platform.commons.logging.Logger;
 import org.junit.platform.commons.logging.LoggerFactory;
 import ust.sdet.Builders.User;
-import ust.sdet.Builders.UserSeeder;
 import ust.sdet.Response.BookResponse;
 import ust.sdet.Response.CreateUserResponse;
 import ust.sdet.Response.TokenResponse;
@@ -15,7 +13,6 @@ import ust.sdet.clients.CreateUserClient;
 import ust.sdet.clients.GenerateTokenClient;
 import ust.sdet.clients.RetrieveBooksClient;
 
-import static io.restassured.RestAssured.given;
 
 
 @Epic("BookStore Management")
