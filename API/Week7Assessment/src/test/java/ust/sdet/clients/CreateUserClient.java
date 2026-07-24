@@ -1,6 +1,8 @@
 package ust.sdet.clients;
 
+import io.qameta.allure.Param;
 import io.qameta.allure.Step;
+import io.qameta.allure.model.Parameter;
 import io.restassured.response.Response;
 import io.restassured.specification.RequestSpecification;
 import io.restassured.specification.ResponseSpecification;
@@ -28,7 +30,7 @@ public class CreateUserClient {
     Secrets secrets = new Secrets();
 
     @Step("Creating the User Request")
-    public CreateUserResponse CreateUser(User user){
+    public CreateUserResponse CreateUser(@Param(mode = Parameter.Mode.MASKED)User user){
 
         log.info("Starting the create user process");
 

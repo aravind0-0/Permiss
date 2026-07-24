@@ -20,9 +20,5 @@
   {
     "name": "Test Defects",
     "matchedStatuses": ["broken"]
-  },
-  {
-    "name": "Passed",
-    "matchedStatuses": ["passed"]
   }
 ]
