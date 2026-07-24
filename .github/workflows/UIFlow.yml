@@ -2,9 +2,9 @@ name: UI CI
 
 on:
   push:
-    branches: [ "capstone/310962-aravind-jl" ]
+    branches: [ "main","capstone/310962-aravind-jl" ]
   pull_request:
-    branches: [ "capstone/310962-aravind-jl" ]
+    branches: [ "main","capstone/310962-aravind-jl" ]
 
 jobs:
   test:
